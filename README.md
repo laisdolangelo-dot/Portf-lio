@@ -1,6 +1,6 @@
 # Laís Dolangelo · Portfólio profissional
 
-Sou Analista Financeira Pleno II em Belo Horizonte, MG, e curso Análise e Desenvolvimento de Sistemas. Desenvolvo aplicações web e desktop, automações e ferramentas de análise de dados para necessidades operacionais.
+Sou Analista Financeira Sênior em Belo Horizonte, MG, e curso Análise e Desenvolvimento de Sistemas. Desenvolvo aplicações web e desktop, automações e ferramentas de análise de dados para necessidades operacionais.
 
 Identifico oportunidades de melhoria, automatizo tarefas repetitivas e desenvolvo soluções para validar informações e apoiar decisões. Busco unir conhecimento de negócios e tecnologia para desenvolver soluções eficientes, escaláveis e orientadas à qualidade dos dados.
 

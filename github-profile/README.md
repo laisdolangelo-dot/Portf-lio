@@ -1,6 +1,6 @@
 # Laís Dolangelo
 
-Sou Analista Financeira Pleno II em Belo Horizonte, MG, e curso Análise e Desenvolvimento de Sistemas. Desenvolvo aplicações web e desktop, automações e ferramentas de análise de dados para necessidades operacionais.
+Sou Analista Financeira Sênior em Belo Horizonte, MG, e curso Análise e Desenvolvimento de Sistemas. Desenvolvo aplicações web e desktop, automações e ferramentas de análise de dados para necessidades operacionais.
 
 Quero direcionar minha carreira para tecnologia, automação de processos, RPA, integração de sistemas, transformação digital e inteligência artificial aplicada aos negócios. Uso Python em nível básico, com aplicação prática em automações e apoio de ferramentas de IA no desenvolvimento.
 
